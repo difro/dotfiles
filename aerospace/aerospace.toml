@@ -270,9 +270,9 @@ outer.right =      2
     # (lid closed) or to the laptop (one Dell). With three monitors the non-main Dell is
     # matched by position rather than name, since the same Dell is 'main' when it is the
     # only external one; it sits right of the main Dell (laptop below), so it is monitor 3.
-    5 = [ 'built-in', 'secondary' ]
-    6 = [ 'built-in', 'secondary' ]
-    7 = [ 'built-in', 'secondary' ]
+    5 = [ 'secondary' ]
+    6 = [ 'secondary' ]
+    7 = [ 'secondary' ]
     8 = [ 3, 'secondary' ]
     9 = [ 3, 'secondary' ]
 
