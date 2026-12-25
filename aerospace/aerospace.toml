@@ -353,6 +353,11 @@ if.app-id="com.stonerl.Thaw"
 run= [
   "layout floating",
 ]
+[[on-window-detected]]
+if.app-id="com.valvesoftware.steam.helper"
+run= [
+  "layout floating",
+]
 
 # [[on-window-detected]]
 # if.app-id = "com.mitchellh.ghostty"
