@@ -379,4 +379,4 @@ if [ -n "$CURSOR_AGENT" ]; then
     unalias ls
 fi
 
-source /Users/jihoonc/.config/n3r/completion.bash  # n3r completion
+[ -f "$HOME/.config/n3r/completion.bash" ] && source "$HOME/.config/n3r/completion.bash"  # n3r completion
