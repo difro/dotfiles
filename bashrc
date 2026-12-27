@@ -378,3 +378,5 @@ if [ -n "$CURSOR_AGENT" ]; then
     export PS1="$ "
     unalias ls
 fi
+
+source /Users/jihoonc/.config/n3r/completion.bash  # n3r completion
